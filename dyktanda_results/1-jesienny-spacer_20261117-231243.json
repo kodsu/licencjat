@@ -1,0 +1,143 @@
+{
+  "dictation": "1-jesienny-spacer",
+  "title": "Jesienny spacer",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 4,
+    "score": 0.9166666666666666
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Wczoraj wybraliśmy się na długi spacer po lesie.",
+      "answer": "Wczoraj wybraliśmy się na długi spacer po lesie. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 2,
+      "reference": "Wśród pożółkłych liści dostrzegliśmy niewielkiego jeża.",
+      "answer": "Wśród pożółkłych liści dostrzegliśmy niewielkiego jeża. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 3,
+      "reference": "Nieopodal strumienia rosły ogromne paprocie i dzikie krzewy.",
+      "answer": "Nieopodal strumienia rosły ogromne paprocie i dzikie krzewy. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 4,
+      "reference": "Mój młodszy brat próbował odgadnąć, skąd dochodzi tajemniczy szelest.",
+      "answer": "Mój młodszy brat próbował odgadnąć skąd dochodzi tajemniczy szelest. ",
+      "score": 0.9090909090909091,
+      "counts": {
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            34,
+            35
+          ],
+          "cand_span": [
+            35,
+            35
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "odgadnąć",
+          "next_word": "skąd",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "reference": "Nagle zza drzew wyskoczył przestraszony zając i pomknął w głąb lasu.",
+      "answer": "Nagle zza drzew wyskoczył przestraszony zając i pomknął do lasu.",
+      "score": 0.75,
+      "counts": {
+        "word": 3
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "do",
+          "ref_span": [
+            56,
+            56
+          ],
+          "cand_span": [
+            56,
+            58
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            8
+          ],
+          "prev_word": "pomknął",
+          "next_word": "w",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "w",
+          "cand": null,
+          "ref_span": [
+            56,
+            57
+          ],
+          "cand_span": [
+            59,
+            59
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "pomknął",
+          "next_word": "głąb",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "głąb",
+          "cand": null,
+          "ref_span": [
+            58,
+            62
+          ],
+          "cand_span": [
+            59,
+            59
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "w",
+          "next_word": "lasu",
+          "detail": {}
+        }
+      ]
+    }
+  ]
+}

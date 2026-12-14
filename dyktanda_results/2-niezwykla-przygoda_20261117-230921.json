@@ -1,0 +1,191 @@
+{
+  "dictation": "2-niezwykla-przygoda",
+  "title": "Niezwykła przygoda",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 5,
+    "score": 0.9122807017543859
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Pewnego wieczoru Michał znalazł na strychu starą, zakurzoną skrzynię.",
+      "answer": "Pewnego wieczoru Michał znalazł na strychu starą, zakurzoną skrzynię. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 2,
+      "reference": "W środku znajdowały się pożółkłe fotografie, mosiężny zegarek i tajemniczy list.",
+      "answer": "W środku znajowały się pożółke fotografie, mosiężny zegarek i tajemniczy list.",
+      "score": 0.8461538461538461,
+      "counts": {
+        "typo": 2
+      },
+      "errors": [
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "znajdowały",
+          "cand": "znajowały",
+          "ref_span": [
+            13,
+            14
+          ],
+          "cand_span": [
+            13,
+            13
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [
+            2
+          ],
+          "prev_word": "środku",
+          "next_word": "się",
+          "detail": {
+            "ref_char": "d",
+            "position": 4
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "pożółkłe",
+          "cand": "pożółke",
+          "ref_span": [
+            30,
+            31
+          ],
+          "cand_span": [
+            29,
+            29
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "się",
+          "next_word": "fotografie",
+          "detail": {
+            "ref_char": "ł",
+            "position": 6
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "reference": "Chłopiec zawołał siostrę, żeby wspólnie odkryć historię tych przedmiotów.",
+      "answer": "Chłopiec zawołał siostrę, aby wspólnie odktryć historię tych przedmiotów. ",
+      "score": 0.7272727272727273,
+      "counts": {
+        "typo": 3
+      },
+      "errors": [
+        {
+          "kind": "typo_substitution",
+          "category": "typo",
+          "ref": "żeby",
+          "cand": "aby",
+          "ref_span": [
+            26,
+            27
+          ],
+          "cand_span": [
+            26,
+            27
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "siostrę",
+          "next_word": "wspólnie",
+          "detail": {
+            "ref_char": "ż",
+            "cand_char": "a",
+            "position": 0
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "żeby",
+          "cand": "aby",
+          "ref_span": [
+            27,
+            28
+          ],
+          "cand_span": [
+            27,
+            27
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "siostrę",
+          "next_word": "wspólnie",
+          "detail": {
+            "ref_char": "e",
+            "position": 1
+          }
+        },
+        {
+          "kind": "typo_insertion",
+          "category": "typo",
+          "ref": "odkryć",
+          "cand": "odktryć",
+          "ref_span": [
+            43,
+            43
+          ],
+          "cand_span": [
+            42,
+            43
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "wspólnie",
+          "next_word": "historię",
+          "detail": {
+            "cand_char": "t",
+            "position": 3,
+            "doubled": false
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "reference": "Z listu wynikało, że ich pradziadek podróżował niegdyś po dalekich krajach.",
+      "answer": "Z listu wynikało, że ich pradziadek podróżował niegdyś po dalekich krajach. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 5,
+      "reference": "Rodzeństwo postanowiło odnaleźć pozostałe pamiątki ukryte w domu.",
+      "answer": "Rodzeństwo postanowiło odnaleźć pozostałe pamiątki ukryte w domu. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    }
+  ]
+}

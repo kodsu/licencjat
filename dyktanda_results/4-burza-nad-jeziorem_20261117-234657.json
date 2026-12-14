@@ -1,0 +1,1354 @@
+{
+  "dictation": "4-burza-nad-jeziorem",
+  "title": "Burza nad jeziorem",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 61,
+    "score": 0.0
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Niebo pociemniało, chociaż jeszcze przed chwilą świeciło słońce.",
+      "answer": "q",
+      "score": 0.0,
+      "counts": {
+        "word": 9,
+        "punctuation": 2
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "q",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            0,
+            1
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "Niebo",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "Niebo",
+          "cand": null,
+          "ref_span": [
+            0,
+            5
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [],
+          "prev_word": null,
+          "next_word": "pociemniało",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "pociemniało",
+          "cand": null,
+          "ref_span": [
+            6,
+            17
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [],
+          "prev_word": "Niebo",
+          "next_word": "chociaż",
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            17,
+            18
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [],
+          "prev_word": "pociemniało",
+          "next_word": "chociaż",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "chociaż",
+          "cand": null,
+          "ref_span": [
+            19,
+            26
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [],
+          "prev_word": "pociemniało",
+          "next_word": "jeszcze",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "jeszcze",
+          "cand": null,
+          "ref_span": [
+            27,
+            34
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [],
+          "prev_word": "chociaż",
+          "next_word": "przed",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "przed",
+          "cand": null,
+          "ref_span": [
+            35,
+            40
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "jeszcze",
+          "next_word": "chwilą",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "chwilą",
+          "cand": null,
+          "ref_span": [
+            41,
+            47
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [],
+          "prev_word": "przed",
+          "next_word": "świeciło",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "świeciło",
+          "cand": null,
+          "ref_span": [
+            48,
+            56
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [],
+          "prev_word": "chwilą",
+          "next_word": "słońce",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "słońce",
+          "cand": null,
+          "ref_span": [
+            57,
+            63
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "świeciło",
+          "next_word": null,
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": null,
+          "ref_span": [
+            63,
+            64
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "słońce",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "reference": "Nad jeziorem pojawiły się ciężkie, granatowe chmury zwiastujące gwałtowną burzę.",
+      "answer": "q",
+      "score": 0.0,
+      "counts": {
+        "word": 11,
+        "punctuation": 2
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "q",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            0,
+            1
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "Nad",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "Nad",
+          "cand": null,
+          "ref_span": [
+            0,
+            3
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [],
+          "prev_word": null,
+          "next_word": "jeziorem",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "jeziorem",
+          "cand": null,
+          "ref_span": [
+            4,
+            12
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [],
+          "prev_word": "Nad",
+          "next_word": "pojawiły",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "pojawiły",
+          "cand": null,
+          "ref_span": [
+            13,
+            21
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [],
+          "prev_word": "jeziorem",
+          "next_word": "się",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "się",
+          "cand": null,
+          "ref_span": [
+            22,
+            25
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [],
+          "prev_word": "pojawiły",
+          "next_word": "ciężkie",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "ciężkie",
+          "cand": null,
+          "ref_span": [
+            26,
+            33
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [],
+          "prev_word": "się",
+          "next_word": "granatowe",
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            33,
+            34
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "ciężkie",
+          "next_word": "granatowe",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "granatowe",
+          "cand": null,
+          "ref_span": [
+            35,
+            44
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [],
+          "prev_word": "ciężkie",
+          "next_word": "chmury",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "chmury",
+          "cand": null,
+          "ref_span": [
+            45,
+            51
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [],
+          "prev_word": "granatowe",
+          "next_word": "zwiastujące",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "zwiastujące",
+          "cand": null,
+          "ref_span": [
+            52,
+            63
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "chmury",
+          "next_word": "gwałtowną",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "gwałtowną",
+          "cand": null,
+          "ref_span": [
+            64,
+            73
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "zwiastujące",
+          "next_word": "burzę",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "burzę",
+          "cand": null,
+          "ref_span": [
+            74,
+            79
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            10
+          ],
+          "cand_tokens": [],
+          "prev_word": "gwałtowną",
+          "next_word": null,
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": null,
+          "ref_span": [
+            79,
+            80
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            11
+          ],
+          "cand_tokens": [],
+          "prev_word": "burzę",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "reference": "Rybacy pospiesznie schowali wędki i ruszyli w stronę pobliskiej przystani.",
+      "answer": "q",
+      "score": 0.0,
+      "counts": {
+        "word": 11,
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "q",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            0,
+            1
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "Rybacy",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "Rybacy",
+          "cand": null,
+          "ref_span": [
+            0,
+            6
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [],
+          "prev_word": null,
+          "next_word": "pospiesznie",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "pospiesznie",
+          "cand": null,
+          "ref_span": [
+            7,
+            18
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [],
+          "prev_word": "Rybacy",
+          "next_word": "schowali",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "schowali",
+          "cand": null,
+          "ref_span": [
+            19,
+            27
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [],
+          "prev_word": "pospiesznie",
+          "next_word": "wędki",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "wędki",
+          "cand": null,
+          "ref_span": [
+            28,
+            33
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [],
+          "prev_word": "schowali",
+          "next_word": "i",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "i",
+          "cand": null,
+          "ref_span": [
+            34,
+            35
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [],
+          "prev_word": "wędki",
+          "next_word": "ruszyli",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "ruszyli",
+          "cand": null,
+          "ref_span": [
+            36,
+            43
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "i",
+          "next_word": "w",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "w",
+          "cand": null,
+          "ref_span": [
+            44,
+            45
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [],
+          "prev_word": "ruszyli",
+          "next_word": "stronę",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "stronę",
+          "cand": null,
+          "ref_span": [
+            46,
+            52
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [],
+          "prev_word": "w",
+          "next_word": "pobliskiej",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "pobliskiej",
+          "cand": null,
+          "ref_span": [
+            53,
+            63
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "stronę",
+          "next_word": "przystani",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "przystani",
+          "cand": null,
+          "ref_span": [
+            64,
+            73
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "pobliskiej",
+          "next_word": null,
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": null,
+          "ref_span": [
+            73,
+            74
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            10
+          ],
+          "cand_tokens": [],
+          "prev_word": "przystani",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "reference": "Wkrótce rozległ się potężny grzmot, a z nieba lunął rzęsisty deszcz.",
+      "answer": "q",
+      "score": 0.0,
+      "counts": {
+        "word": 12,
+        "punctuation": 2
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "q",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            0,
+            1
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "Wkrótce",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "Wkrótce",
+          "cand": null,
+          "ref_span": [
+            0,
+            7
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [],
+          "prev_word": null,
+          "next_word": "rozległ",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "rozległ",
+          "cand": null,
+          "ref_span": [
+            8,
+            15
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [],
+          "prev_word": "Wkrótce",
+          "next_word": "się",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "się",
+          "cand": null,
+          "ref_span": [
+            16,
+            19
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [],
+          "prev_word": "rozległ",
+          "next_word": "potężny",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "potężny",
+          "cand": null,
+          "ref_span": [
+            20,
+            27
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [],
+          "prev_word": "się",
+          "next_word": "grzmot",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "grzmot",
+          "cand": null,
+          "ref_span": [
+            28,
+            34
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [],
+          "prev_word": "potężny",
+          "next_word": "a",
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            34,
+            35
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "grzmot",
+          "next_word": "a",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "a",
+          "cand": null,
+          "ref_span": [
+            36,
+            37
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [],
+          "prev_word": "grzmot",
+          "next_word": "z",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "z",
+          "cand": null,
+          "ref_span": [
+            38,
+            39
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [],
+          "prev_word": "a",
+          "next_word": "nieba",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "nieba",
+          "cand": null,
+          "ref_span": [
+            40,
+            45
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "z",
+          "next_word": "lunął",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "lunął",
+          "cand": null,
+          "ref_span": [
+            46,
+            51
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "nieba",
+          "next_word": "rzęsisty",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "rzęsisty",
+          "cand": null,
+          "ref_span": [
+            52,
+            60
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            10
+          ],
+          "cand_tokens": [],
+          "prev_word": "lunął",
+          "next_word": "deszcz",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "deszcz",
+          "cand": null,
+          "ref_span": [
+            61,
+            67
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            11
+          ],
+          "cand_tokens": [],
+          "prev_word": "rzęsisty",
+          "next_word": null,
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": null,
+          "ref_span": [
+            67,
+            68
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            12
+          ],
+          "cand_tokens": [],
+          "prev_word": "deszcz",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "reference": "Dopiero po kilkudziesięciu minutach zza chmur wyjrzała nieśmiało tęcza.",
+      "answer": "q",
+      "score": 0.0,
+      "counts": {
+        "word": 10,
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "q",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            0,
+            1
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "Dopiero",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "Dopiero",
+          "cand": null,
+          "ref_span": [
+            0,
+            7
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [],
+          "prev_word": null,
+          "next_word": "po",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "po",
+          "cand": null,
+          "ref_span": [
+            8,
+            10
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [],
+          "prev_word": "Dopiero",
+          "next_word": "kilkudziesięciu",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "kilkudziesięciu",
+          "cand": null,
+          "ref_span": [
+            11,
+            26
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [],
+          "prev_word": "po",
+          "next_word": "minutach",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "minutach",
+          "cand": null,
+          "ref_span": [
+            27,
+            35
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [],
+          "prev_word": "kilkudziesięciu",
+          "next_word": "zza",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "zza",
+          "cand": null,
+          "ref_span": [
+            36,
+            39
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [],
+          "prev_word": "minutach",
+          "next_word": "chmur",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "chmur",
+          "cand": null,
+          "ref_span": [
+            40,
+            45
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "zza",
+          "next_word": "wyjrzała",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "wyjrzała",
+          "cand": null,
+          "ref_span": [
+            46,
+            54
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [],
+          "prev_word": "chmur",
+          "next_word": "nieśmiało",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "nieśmiało",
+          "cand": null,
+          "ref_span": [
+            55,
+            64
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [],
+          "prev_word": "wyjrzała",
+          "next_word": "tęcza",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "tęcza",
+          "cand": null,
+          "ref_span": [
+            65,
+            70
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "nieśmiało",
+          "next_word": null,
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": null,
+          "ref_span": [
+            70,
+            71
+          ],
+          "cand_span": [
+            1,
+            1
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "tęcza",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    }
+  ]
+}

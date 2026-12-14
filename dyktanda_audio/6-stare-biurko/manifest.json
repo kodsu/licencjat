@@ -1,0 +1,37 @@
+{
+  "dictation": "6-stare-biurko",
+  "items": {
+    "s01_c443f7f758bd.mp3": {
+      "index": 1,
+      "text": "Stare biurko, z którego pamiętam jeszcze zapach starego papieru, posiadało wykwintną, choć nieco zniszczoną, obwość z ciemnego dębu.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "c443f7f758bd",
+      "created": "2026-11-18T14:44:13"
+    },
+    "s02_73f350d30218.mp3": {
+      "index": 2,
+      "text": "Na jego szorstkiej powierzchni, pośród rozsypanych długopisów i starych listów, leżał zwinięty w rulon, tajemniczy fragment manuskryptu, którego treść pozostawała nieodczytana.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "73f350d30218",
+      "created": "2026-11-18T14:44:19"
+    },
+    "s03_3a20878eeb53.mp3": {
+      "index": 3,
+      "text": "Zauważyłam, że lakier na biurku, mimo wielu lat, zachował jeszcze delikatny, bursztynowy odcień, świadczący o wcześniejszej pielęgnacji i dbałości.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "3a20878eeb53",
+      "created": "2026-11-18T14:44:24"
+    },
+    "s04_e387e26ae98f.mp3": {
+      "index": 4,
+      "text": "W głębi szuflady, ukryty przed światem, znalazłam stary, skórzany notes, w którym, z wdziękiem i precyzją, zapisano przemyślane przemyślenia i refleksje, a pod nimi, niedokończoną definicję słowa \"nostalgia\".",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "e387e26ae98f",
+      "created": "2026-11-18T14:44:30"
+    }
+  }
+}

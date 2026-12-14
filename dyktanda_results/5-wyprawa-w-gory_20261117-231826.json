@@ -1,0 +1,935 @@
+{
+  "dictation": "5-wyprawa-w-gory",
+  "title": "Wyprawa w góry",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 37,
+    "score": 0.30188679245283023
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Wczesnym rankiem wyruszyliśmy na wymagającą wyprawę w Bieszczady.",
+      "answer": "Wczesnym rankiem wyruszyliśmy na wymagającą wyprawę w Bieszczady.",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 2,
+      "reference": "Ścieżka prowadziła przez gęste zarośla, kamieniste zbocza i malownicze połoniny.",
+      "answer": "Ścieżka prowadziła przez gęste zarośla, kamieniste zbocza i malownicze połoniny. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 3,
+      "reference": "Nasz przewodnik ostrzegł nas przed gwałtownymi zmianami pogody.",
+      "answer": "nasz pżewodnik ostżegł nas przed gwałtownymi zmianami pogoody.",
+      "score": 0.5555555555555556,
+      "counts": {
+        "case": 1,
+        "spelling": 2,
+        "typo": 1
+      },
+      "errors": [
+        {
+          "kind": "case_missing_capital",
+          "category": "case",
+          "ref": "Nasz",
+          "cand": "nasz",
+          "ref_span": [
+            0,
+            4
+          ],
+          "cand_span": [
+            0,
+            4
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "przewodnik",
+          "detail": {
+            "positions": [
+              0
+            ]
+          }
+        },
+        {
+          "kind": "rz_z",
+          "category": "spelling",
+          "ref": "przewodnik",
+          "cand": "pżewodnik",
+          "ref_span": [
+            6,
+            8
+          ],
+          "cand_span": [
+            6,
+            7
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [
+            1
+          ],
+          "prev_word": "Nasz",
+          "next_word": "ostrzegł",
+          "detail": {
+            "rule": "rz→ż",
+            "ref_fragment": "rz",
+            "cand_fragment": "ż",
+            "position": 1
+          }
+        },
+        {
+          "kind": "rz_z",
+          "category": "spelling",
+          "ref": "ostrzegł",
+          "cand": "ostżegł",
+          "ref_span": [
+            19,
+            21
+          ],
+          "cand_span": [
+            18,
+            19
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [
+            2
+          ],
+          "prev_word": "przewodnik",
+          "next_word": "nas",
+          "detail": {
+            "rule": "rz→ż",
+            "ref_fragment": "rz",
+            "cand_fragment": "ż",
+            "position": 3
+          }
+        },
+        {
+          "kind": "typo_insertion",
+          "category": "typo",
+          "ref": "pogody",
+          "cand": "pogoody",
+          "ref_span": [
+            60,
+            60
+          ],
+          "cand_span": [
+            58,
+            59
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [
+            7
+          ],
+          "prev_word": "zmianami",
+          "next_word": null,
+          "detail": {
+            "cand_char": "o",
+            "position": 4,
+            "doubled": true
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "reference": "Mimo zmęczenia podziwialiśmy przepiękne widoki rozciągające się z najwyższego szczytu.",
+      "answer": "Mimo zmęczenia, podziwialiśmy piękne widoki rozpościerające się z najwyrzszego szczytu. ",
+      "score": 0.0,
+      "counts": {
+        "punctuation": 1,
+        "typo": 9,
+        "spelling": 1
+      },
+      "errors": [
+        {
+          "kind": "punct_extra",
+          "category": "punctuation",
+          "ref": null,
+          "cand": ",",
+          "ref_span": [
+            15,
+            15
+          ],
+          "cand_span": [
+            14,
+            15
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            2
+          ],
+          "prev_word": "zmęczenia",
+          "next_word": "podziwialiśmy",
+          "detail": {}
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "przepiękne",
+          "cand": "piękne",
+          "ref_span": [
+            30,
+            31
+          ],
+          "cand_span": [
+            31,
+            31
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "podziwialiśmy",
+          "next_word": "widoki",
+          "detail": {
+            "ref_char": "r",
+            "position": 1
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "przepiękne",
+          "cand": "piękne",
+          "ref_span": [
+            31,
+            32
+          ],
+          "cand_span": [
+            31,
+            31
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "podziwialiśmy",
+          "next_word": "widoki",
+          "detail": {
+            "ref_char": "z",
+            "position": 2
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "przepiękne",
+          "cand": "piękne",
+          "ref_span": [
+            32,
+            33
+          ],
+          "cand_span": [
+            31,
+            31
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "podziwialiśmy",
+          "next_word": "widoki",
+          "detail": {
+            "ref_char": "e",
+            "position": 3
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "przepiękne",
+          "cand": "piękne",
+          "ref_span": [
+            33,
+            34
+          ],
+          "cand_span": [
+            31,
+            31
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "podziwialiśmy",
+          "next_word": "widoki",
+          "detail": {
+            "ref_char": "p",
+            "position": 4
+          }
+        },
+        {
+          "kind": "typo_insertion",
+          "category": "typo",
+          "ref": "rozciągające",
+          "cand": "rozpościerające",
+          "ref_span": [
+            50,
+            50
+          ],
+          "cand_span": [
+            47,
+            48
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "widoki",
+          "next_word": "się",
+          "detail": {
+            "cand_char": "p",
+            "position": 3,
+            "doubled": false
+          }
+        },
+        {
+          "kind": "typo_insertion",
+          "category": "typo",
+          "ref": "rozciągające",
+          "cand": "rozpościerające",
+          "ref_span": [
+            50,
+            50
+          ],
+          "cand_span": [
+            48,
+            49
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "widoki",
+          "next_word": "się",
+          "detail": {
+            "cand_char": "o",
+            "position": 3,
+            "doubled": false
+          }
+        },
+        {
+          "kind": "typo_insertion",
+          "category": "typo",
+          "ref": "rozciągające",
+          "cand": "rozpościerające",
+          "ref_span": [
+            50,
+            50
+          ],
+          "cand_span": [
+            49,
+            50
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "widoki",
+          "next_word": "się",
+          "detail": {
+            "cand_char": "ś",
+            "position": 3,
+            "doubled": false
+          }
+        },
+        {
+          "kind": "typo_substitution",
+          "category": "typo",
+          "ref": "rozciągające",
+          "cand": "rozpościerające",
+          "ref_span": [
+            52,
+            53
+          ],
+          "cand_span": [
+            52,
+            53
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "widoki",
+          "next_word": "się",
+          "detail": {
+            "ref_char": "ą",
+            "cand_char": "e",
+            "position": 5
+          }
+        },
+        {
+          "kind": "typo_substitution",
+          "category": "typo",
+          "ref": "rozciągające",
+          "cand": "rozpościerające",
+          "ref_span": [
+            53,
+            54
+          ],
+          "cand_span": [
+            53,
+            54
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "widoki",
+          "next_word": "się",
+          "detail": {
+            "ref_char": "g",
+            "cand_char": "r",
+            "position": 6
+          }
+        },
+        {
+          "kind": "rz_z",
+          "category": "spelling",
+          "ref": "najwyższego",
+          "cand": "najwyrzszego",
+          "ref_span": [
+            71,
+            72
+          ],
+          "cand_span": [
+            71,
+            73
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [
+            9
+          ],
+          "prev_word": "z",
+          "next_word": "szczytu",
+          "detail": {
+            "rule": "ż→rz",
+            "ref_fragment": "ż",
+            "cand_fragment": "rz",
+            "position": 5
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "reference": "Wieczorem wróciliśmy do schroniska, gdzie czekała na nas gorąca herbata.",
+      "answer": "Mimo zmęczenia, podziwialiśmy piękne widoki rozpościerające się z najwyrzszego szczytu. p",
+      "score": 0.0,
+      "counts": {
+        "word": 21,
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "Mimo",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            0,
+            4
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "Wieczorem",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "zmęczenia",
+          "ref_span": [
+            0,
+            0
+          ],
+          "cand_span": [
+            5,
+            14
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            1
+          ],
+          "prev_word": null,
+          "next_word": "Wieczorem",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "Wieczorem",
+          "cand": null,
+          "ref_span": [
+            0,
+            9
+          ],
+          "cand_span": [
+            14,
+            14
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [],
+          "prev_word": null,
+          "next_word": "wróciliśmy",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "wróciliśmy",
+          "cand": null,
+          "ref_span": [
+            10,
+            20
+          ],
+          "cand_span": [
+            14,
+            14
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [],
+          "prev_word": "Wieczorem",
+          "next_word": "do",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "do",
+          "cand": null,
+          "ref_span": [
+            21,
+            23
+          ],
+          "cand_span": [
+            14,
+            14
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [],
+          "prev_word": "wróciliśmy",
+          "next_word": "schroniska",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "schroniska",
+          "cand": null,
+          "ref_span": [
+            24,
+            34
+          ],
+          "cand_span": [
+            14,
+            14
+          ],
+          "ref_tokens": [
+            3
+          ],
+          "cand_tokens": [],
+          "prev_word": "do",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "podziwialiśmy",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            16,
+            29
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            3
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "piękne",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            30,
+            36
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "widoki",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            37,
+            43
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            5
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "rozpościerające",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            44,
+            59
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            6
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "się",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            60,
+            63
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            7
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "z",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            64,
+            65
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            8
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "najwyrzszego",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            66,
+            78
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            9
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "szczytu",
+          "ref_span": [
+            36,
+            36
+          ],
+          "cand_span": [
+            79,
+            86
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            10
+          ],
+          "prev_word": "schroniska",
+          "next_word": "gdzie",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "gdzie",
+          "cand": null,
+          "ref_span": [
+            36,
+            41
+          ],
+          "cand_span": [
+            86,
+            86
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "schroniska",
+          "next_word": "czekała",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "czekała",
+          "cand": null,
+          "ref_span": [
+            42,
+            49
+          ],
+          "cand_span": [
+            86,
+            86
+          ],
+          "ref_tokens": [
+            6
+          ],
+          "cand_tokens": [],
+          "prev_word": "gdzie",
+          "next_word": "na",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "na",
+          "cand": null,
+          "ref_span": [
+            50,
+            52
+          ],
+          "cand_span": [
+            86,
+            86
+          ],
+          "ref_tokens": [
+            7
+          ],
+          "cand_tokens": [],
+          "prev_word": "czekała",
+          "next_word": "nas",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "nas",
+          "cand": null,
+          "ref_span": [
+            53,
+            56
+          ],
+          "cand_span": [
+            86,
+            86
+          ],
+          "ref_tokens": [
+            8
+          ],
+          "cand_tokens": [],
+          "prev_word": "na",
+          "next_word": "gorąca",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "gorąca",
+          "cand": null,
+          "ref_span": [
+            57,
+            63
+          ],
+          "cand_span": [
+            86,
+            86
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "nas",
+          "next_word": "herbata",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "herbata",
+          "cand": null,
+          "ref_span": [
+            64,
+            71
+          ],
+          "cand_span": [
+            86,
+            86
+          ],
+          "ref_tokens": [
+            10
+          ],
+          "cand_tokens": [],
+          "prev_word": "gorąca",
+          "next_word": null,
+          "detail": {}
+        },
+        {
+          "kind": "punct_misplaced",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": ".",
+          "ref_span": [
+            71,
+            72
+          ],
+          "cand_span": [
+            86,
+            87
+          ],
+          "ref_tokens": [
+            11
+          ],
+          "cand_tokens": [
+            11
+          ],
+          "prev_word": "herbata",
+          "next_word": null,
+          "detail": {
+            "subtype": "spacing",
+            "ref_space_before": false,
+            "ref_space_after": false,
+            "cand_space_before": false,
+            "cand_space_after": true
+          }
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "p",
+          "ref_span": [
+            72,
+            72
+          ],
+          "cand_span": [
+            88,
+            89
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            12
+          ],
+          "prev_word": "herbata",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    }
+  ]
+}

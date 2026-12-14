@@ -1,0 +1,272 @@
+[
+ {
+  "word": "kożuch",
+  "p_err": 0.9875509432987871,
+  "best": "koszuch",
+  "cat": "OTHER",
+  "dlogp": 4.336723327636719,
+  "n_cands": 13,
+  "logp": -20.87437629699707
+ },
+ {
+  "word": "bąbel",
+  "p_err": 0.962379430648039,
+  "best": "bombel",
+  "cat": "NASAL",
+  "dlogp": 3.117765426635742,
+  "n_cands": 3,
+  "logp": -20.410476684570312
+ },
+ {
+  "word": "rzeźbiarz",
+  "p_err": 0.6796228220130509,
+  "best": "rzeźbiasz",
+  "cat": "OTHER",
+  "dlogp": 0.6757164001464844,
+  "n_cands": 25,
+  "logp": -22.25058364868164
+ },
+ {
+  "word": "zdrój",
+  "p_err": 0.6596135304504482,
+  "best": "zdruj",
+  "cat": "O_U",
+  "dlogp": 0.6615724563598633,
+  "n_cands": 1,
+  "logp": -15.555887222290039
+ },
+ {
+  "word": "żołądź",
+  "p_err": 0.40466066882753227,
+  "best": "żołądzi",
+  "cat": "SOFTENING",
+  "dlogp": -0.3863029479980469,
+  "n_cands": 24,
+  "logp": -18.065576553344727
+ },
+ {
+  "word": "źrebię",
+  "p_err": 0.36876608273153644,
+  "best": "źrebiem",
+  "cat": "NASAL",
+  "dlogp": -0.6639137268066406,
+  "n_cands": 13,
+  "logp": -18.674144744873047
+ },
+ {
+  "word": "chociaż",
+  "p_err": 0.20673236479250245,
+  "best": "chociarz",
+  "cat": "RZ_Z",
+  "dlogp": -1.929117202758789,
+  "n_cands": 23,
+  "logp": -15.754173278808594
+ },
+ {
+  "word": "hierarchia",
+  "p_err": 0.15932225648816079,
+  "best": "chierarchia",
+  "cat": "CH_H",
+  "dlogp": -1.9199104309082031,
+  "n_cands": 25,
+  "logp": -28.431812286376953
+ },
+ {
+  "word": "ażeby",
+  "p_err": 0.07225679362214688,
+  "best": "arzeby",
+  "cat": "RZ_Z",
+  "dlogp": -2.6865406036376953,
+  "n_cands": 2,
+  "logp": -16.544458389282227
+ },
+ {
+  "word": "łódź",
+  "p_err": 0.06624400362856364,
+  "best": "łódzi",
+  "cat": "SOFTENING",
+  "dlogp": -2.6458702087402344,
+  "n_cands": 1,
+  "logp": -13.501489639282227
+ },
+ {
+  "word": "trzcina",
+  "p_err": 0.054419658272824245,
+  "best": "tżcina",
+  "cat": "RZ_Z",
+  "dlogp": -2.917196273803711,
+  "n_cands": 8,
+  "logp": -20.09703254699707
+ },
+ {
+  "word": "chrapać",
+  "p_err": 0.042177861120094806,
+  "best": "hrapać",
+  "cat": "CH_H",
+  "dlogp": -3.270273208618164,
+  "n_cands": 5,
+  "logp": -17.951068878173828
+ },
+ {
+  "word": "dźwig",
+  "p_err": 0.02314507323712367,
+  "best": "dziwig",
+  "cat": "SOFTENING",
+  "dlogp": -3.8982906341552734,
+  "n_cands": 5,
+  "logp": -15.83735466003418
+ },
+ {
+  "word": "wąsy",
+  "p_err": 0.018118254494257857,
+  "best": "wonsy",
+  "cat": "NASAL",
+  "dlogp": -4.03101921081543,
+  "n_cands": 3,
+  "logp": -14.4530029296875
+ },
+ {
+  "word": "trzmiel",
+  "p_err": 0.016601572777826035,
+  "best": "tżmiel",
+  "cat": "RZ_Z",
+  "dlogp": -4.105369567871094,
+  "n_cands": 8,
+  "logp": -19.72242546081543
+ },
+ {
+  "word": "ogórek",
+  "p_err": 0.014682296011045759,
+  "best": "ogurek",
+  "cat": "O_U",
+  "dlogp": -4.206321716308594,
+  "n_cands": 1,
+  "logp": -15.580554962158203
+ },
+ {
+  "word": "jeżeli",
+  "p_err": 0.012737504380817222,
+  "best": "jeszeli",
+  "cat": "OTHER",
+  "dlogp": -4.723568916320801,
+  "n_cands": 8,
+  "logp": -13.737969398498535
+ },
+ {
+  "word": "ósmy",
+  "p_err": 0.009037029099254856,
+  "best": "usmy",
+  "cat": "O_U",
+  "dlogp": -4.6973466873168945,
+  "n_cands": 1,
+  "logp": -14.41736888885498
+ },
+ {
+  "word": "rozstrzygnąć",
+  "p_err": 0.008149895703825183,
+  "best": "rozstrzygnąci",
+  "cat": "SOFTENING",
+  "dlogp": -4.821537017822266,
+  "n_cands": 17,
+  "logp": -21.972190856933594
+ },
+ {
+  "word": "ćwiartka",
+  "p_err": 0.004478183876427955,
+  "best": "ciwiartka",
+  "cat": "SOFTENING",
+  "dlogp": -5.492588043212891,
+  "n_cands": 5,
+  "logp": -20.47884750366211
+ },
+ {
+  "word": "brzoza",
+  "p_err": 0.002610599177362949,
+  "best": "bszoza",
+  "cat": "OTHER",
+  "dlogp": -6.278802871704102,
+  "n_cands": 2,
+  "logp": -20.41762924194336
+ },
+ {
+  "word": "podróż",
+  "p_err": 0.0014509967636328058,
+  "best": "podruż",
+  "cat": "O_U",
+  "dlogp": -6.83120059967041,
+  "n_cands": 5,
+  "logp": -10.50113582611084
+ },
+ {
+  "word": "uśmiech",
+  "p_err": 0.00021130983281913984,
+  "best": "uśmiecch",
+  "cat": "CH_H",
+  "dlogp": -8.577438354492188,
+  "n_cands": 19,
+  "logp": -10.617431640625
+ },
+ {
+  "word": "szczęście",
+  "p_err": 0.00019257450080534255,
+  "best": "szczęściie",
+  "cat": "OTHER",
+  "dlogp": -9.393590927124023,
+  "n_cands": 31,
+  "logp": -9.70135498046875
+ },
+ {
+  "word": "przyjaciel",
+  "p_err": 0.00015357998286280594,
+  "best": "przyjaciiel",
+  "cat": "OTHER",
+  "dlogp": -8.800459861755371,
+  "n_cands": 11,
+  "logp": -10.018803596496582
+ },
+ {
+  "word": "szczypiorek",
+  "p_err": 0.00011489145691800928,
+  "best": "rzczypiorek",
+  "cat": "OTHER",
+  "dlogp": -9.1129150390625,
+  "n_cands": 8,
+  "logp": -26.205036163330078
+ },
+ {
+  "word": "wszechświat",
+  "p_err": 4.934730459960068e-05,
+  "best": "wrzechświat",
+  "cat": "OTHER",
+  "dlogp": -10.341047286987305,
+  "n_cands": 25,
+  "logp": -19.372032165527344
+ },
+ {
+  "word": "pierwiastek",
+  "p_err": 1.4520502940151836e-05,
+  "best": "pierwiiastek",
+  "cat": "OTHER",
+  "dlogp": -11.382436752319336,
+  "n_cands": 8,
+  "logp": -21.065425872802734
+ },
+ {
+  "word": "śmierć",
+  "p_err": 1.1715436423420655e-05,
+  "best": "śmiierć",
+  "cat": "OTHER",
+  "dlogp": -11.872288703918457,
+  "n_cands": 8,
+  "logp": -12.016627311706543
+ },
+ {
+  "word": "bezwzględny",
+  "p_err": 2.801658742779267e-07,
+  "best": "bezwzglemdny",
+  "cat": "NASAL",
+  "dlogp": -15.104841232299805,
+  "n_cands": 2,
+  "logp": -22.534746170043945
+ }
+]

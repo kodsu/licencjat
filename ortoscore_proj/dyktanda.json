@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "dictations": [
+    {
+      "id": "1-wycieczka-do-krakowa",
+      "number": 1,
+      "title": "Wycieczka do Krakowa",
+      "sentences": [
+        "1.",
+        "**Wycieczka do Krakowa**:\n*Trudne wyrazy**: **wycieczka**, **Krakowa**, **trudne wyrazy**\n\n2.",
+        "**Zwiedzanie Wawelu**:\n*Trudne wyrazy**: **Wawelu**, **szlakiem**, **niezwykłym**\n\n3.",
+        "*"
+      ]
+    },
+    {
+      "id": "2-wycieczka-do-krakowa",
+      "number": 2,
+      "title": "Wycieczka do Krakowa",
+      "sentences": [
+        "1.",
+        "**Wycieczka do Krakowa**:\n*Trudne wyrazy**: **wycieczka**, **Krakowa**, **trudne wyrazy**\n\n2.",
+        "**Zwiedzanie Wawelu**:\n*Trudne wyrazy**: **Wawelu**, **szlakiem**, **niezwykłym**\n\n3.",
+        "*"
+      ]
+    },
+    {
+      "id": "3-wycieczka-do-krakowa",
+      "number": 3,
+      "title": "Wycieczka do Krakowa",
+      "sentences": [
+        "1.",
+        "**Wczoraj wieczorem mój przyjaciel zauważył rzadkiego puszczyka.**\n2.",
+        "**Głośne pohukiwanie ptaka rozbrzmiewało w całym ciemnym lesie.**\n3.",
+        "*"
+      ]
+    },
+    {
+      "id": "4-zabawa-w-parku",
+      "number": 4,
+      "title": "Zabawa w parku",
+      "sentences": [
+        "1.",
+        "**Park pełen radości**\n2.",
+        "**Dźwięki natury**\n3.",
+        "*"
+      ]
+    },
+    {
+      "id": "5-zabawa-w-parku",
+      "number": 5,
+      "title": "Zabawa w parku",
+      "sentences": [
+        "1.",
+        "**Park pełen radości**\n2.",
+        "**Dźwięki natury**\n3.",
+        "*"
+      ]
+    },
+    {
+      "id": "6-zabawa-w-parku",
+      "number": 6,
+      "title": "Zabawa w parku",
+      "sentences": [
+        "W parku pełnym zieleni dzieci z radością bawiły się na huśtawkach.",
+        "Słońce delikatnie grzało, a w powietrzu unosił się zapach świeżo skoszonej trawy.",
+        "Przyjaciele z radością skakali przez kałuże i śmiali się głośno.",
+        "C"
+      ]
+    },
+    {
+      "id": "7-zyd-w-karczmie",
+      "number": 7,
+      "title": "Żyd w karczmie",
+      "sentences": [
+        "Żyd, który używał w karczmie swojej zwykłej rutyny, zdziwił się uwielbionym wzruszeniu, zjawiąjącym się wotoczeniu.",
+        "Karczma zwykle była zatłoczona, zwykle mężczyznami o zsilnych rękach, zwykle hardziwych roblikach.",
+        "Rzucił księzyczkę zwzrokiem, zwykłym rychłym zbadaniem wuzrokiem.",
+        "Obok, zwyczajnego karczmarza, zwyczajnego służącego rozmawiał roblikz karczmy.",
+        "Chłopz hojnymi czynami zwykle brał rozwód wzamien historię wswoich ciekawych kartach."
+      ]
+    },
+    {
+      "id": "8-zyd-w-karczmie",
+      "number": 8,
+      "title": "Żyd w karczmie",
+      "sentences": [
+        "Zima była wyjątkowo surowa, a w karczmie panował chłodny, zamyślony nastrój.",
+        "Żyd, przykryty grubym płaszczem, z niepewnością obserwował mężczyznę, który głośno chrapił przy kominku.",
+        "W kącie karczmy, schowany w cieniu, siedział starszy człowiek, który z melancholią wypił swój ostatni łyk chłodnego piwa.",
+        "Rzucał nerwowe spojrzenia na drzwi, martwiąc się o nieznanego gościa, który właśnie wkraczał do środka.",
+        "Uśmiechając się gorzko, przypomniał sobie dawne, szczęśliwe chwile spędzone z ukochaną żoną i synem, których już nigdy nie spotka."
+      ]
+    },
+    {
+      "id": "9-zyd-w-karczmie",
+      "number": 9,
+      "title": "Żyd w karczmie",
+      "sentences": [
+        "Zima była wyjątkowo surowa, a w karczmie panował chłodny, zamyślony nastrój.",
+        "Żyd, przykryty grubym płaszczem, z niepewnością obserwował mężczyznę, który głośno chrapił przy kominku.",
+        "W kącie karczmy, schowany w cieniu, siedział starszy człowiek, który z melancholią wypił swój ostatni łyk chłodnego piwa.",
+        "Rzucał nerwowe spojrzenia na drzwi, martwiąc się o nieznanego gościa, który właśnie wkraczał do środka.",
+        "Uśmiechając się gorzko, przypomniał sobie dawne, szczęśliwe chwile spędzone z ukochaną żoną i synem, których już nigdy nie spotka."
+      ]
+    },
+    {
+      "id": "10-zyd-w-karczmie",
+      "number": 10,
+      "title": "Żyd w karczmie",
+      "sentences": [
+        "W karczmie, w półmroku, siedział samotny żyd, przyczajony nad szklanką chłodnego piwa.",
+        "Zza stołu, z wyraźną chęcią, zaczął wściele rzucać w jego kierunku stare, brudne karty.",
+        "Właściciel, z obrzydzeniem w głosie, krzyknął, żeby go poskromił, a jego żona wpatrywała się w niego z niepokojem.",
+        "Wokół panował gęsty, chłodny klimat, przerywany jedynie cichym, chuchaniem kominka i szumem rozmów przy kolejnych stolikach.",
+        "Mężczyzna, z twarzą pokrytą zmęczeniem i żalu, wpatrywał się w odbicie swojego zmęczonego twarzy w rozlanej cieczy, myśląc o swoich utraconych dóbr i rodzinie."
+      ]
+    },
+    {
+      "id": "11-lato-w-berlinie",
+      "number": 11,
+      "title": "Lato w berlinie",
+      "sentences": [
+        "Berlin w lecie tętni życiem, a w powietrzu unosi się zapach świeżych hot dogów i piwa.",
+        "Na Unterseewiese, wśród tłumu ludzi, dzieci radośnie biegały po trawie, bawiąc się piłką i rzucając dookoła frisbee.",
+        "Podczas spaceru po kurtyźnie, zwiedzaliśmy imponujące budynki i podziwialiśmy rzeźby, a w oddali widokiem przykuwały stare, kamienice z charakterystycznymi zdobieniami.",
+        "Wiele osób, chociaż nie znała niemieckiego, próbowało porozumiewać się z miejscowymi, używając gestów i prostych słów, co często kończyło się śmiechem.",
+        "Wiele sklepów oferowało ciekawe pamiątki, a w parkach, pod szumem drzew, można było usłyszeć melodyjny śpiew ptaków i poczuć letnią, beztroską atmosferę."
+      ]
+    },
+    {
+      "id": "12-mokra-niespodzianka",
+      "number": 12,
+      "title": "mokra niespodzianka",
+      "sentences": [
+        "Wiosenny deszcz nagle zamienił się w mokrą niespodziankę, spływając po szklonych liściach drzew.",
+        "Młoda dziewczyna, zdezorientowana i mokra do suchej nitki, szukała schronienia pod rozległym dębem.",
+        "Z nieba spadały ciężkie krople, tworząc błyszczące strumienie na chodniku, a warkot wietrznej huraganu niosł się po ulicach miasta.",
+        "Mimo chłodnego powietrza, w sercu czułem nagły, ciepły przypływ radości, gdy zobaczyłem, że po długiej wędrówce, w końcu dotarłem do domu i mogłem rozpakować mokre ubrania.",
+        "Zaskakująco szybko, po deszczu, w parku rozkwitły kolorowe kwiaty, tworząc piękną, mokrą niespodziankę dla wszystkich spacerowiczów."
+      ]
+    },
+    {
+      "id": "13-dziwny-rozkaz",
+      "number": 13,
+      "title": "dziwny rozkaz",
+      "sentences": [
+        "Dziwny rozkaz brzmiał: „Rzucać chusty na wietrze, gdy tylko wiatr zawieje”.",
+        "Mimo zmierzchu, w ogrodzie jeszcze kwitły nucznie barwne, chwiejne róże.",
+        "Zauważyłem, że żołnierze, mimo zmęczenia po długiej podróży, żartobliwie rzucali kamyki do wody.",
+        "Pamiętaj, że ułożenie słowa \"różowi\" wymaga ostrożności, ponieważ \"ó\" musi być przeczytane jak \"o\".",
+        "Choć w głębi lasu słychać było tylko szum drzew, w sercu czułem, że powinienem rzucać się w nieznane."
+      ]
+    },
+    {
+      "id": "14-wielkanoc",
+      "number": 14,
+      "title": "wielkanoc",
+      "sentences": [
+        "Wielkanoc, tradycja zbliżająca nas do wiosny, to czas pełen symboli i kolorowych dekoracji.",
+        "Zwyczajnie, dzieci zbierają kolorowe jajka, często skryte w zakamarkach ogródków i sadów, a następnie je barwią.",
+        "W kościele nabożeństwo Wielkiej Soboty prowadzi do uroczystej mszy, w której uczestniczy cała społeczność.",
+        "Po świątecznym stole, w powietrzu unosi się zapach świeżych ciast, jak np.",
+        "makaroników, które przygotowuje cała rodzina."
+      ]
+    },
+    {
+      "id": "15-atak-na-wroga",
+      "number": 15,
+      "title": "atak na wroga",
+      "sentences": [
+        "Zobaczył, jak w oddali, na granicy lasu, wściekły, atakuje na wroga zdeterminowany żołnierz, wyposażony w ciężki karabin.",
+        "Wśród krzyków i dymu, armia walczyła z ogromną siłą, próbując odeprzeć nieprzyjacielski szturm.",
+        "Szybko, z determinacją, oddział spenetrował wroga, wykorzystując mroczne, gęste zakola terenu.",
+        "Przerażeni wrogowie, uciekając w panice, zostawili za sobą rozrzucone torby z amunicją i sprzęt wojskowy.",
+        "Po długiej i zaciekłej walce, siły polskie zwycięsko odepchnęły wroga, zapewniając bezpieczny powrót do domu."
+      ]
+    },
+    {
+      "id": "16-szalony-matematyk",
+      "number": 16,
+      "title": "szalony matematyk",
+      "sentences": [
+        "Zafascynowany geometrią, szalony matematyk spędzał całe dnie na rysowaniu skomplikowanych figur w piasku.",
+        "Jego obsesja na punkcie liczb i wzorów prowadziła do dziwacznych, nieprzewidywalnych wyników, a czasem nawet do niebezpiecznych eksperymentów.",
+        "Wśród szalonych obliczeń i skomplikowanych równań, matematyk zapamiętał, że pierwiastkując kwadrat liczby pięciu, otrzymuje właśnie pięć.",
+        "Mimo iż jego zachowanie wydawało się chaotyczne i niepokojące, w jego oczach tlił się błysk genialnej inteligencji i pragnienia zrozumienia wszechświata.",
+        "Ostatecznie, szalony matematyk, otoczony jedynie notatkami i cyferami, pozostawił po sobie fascynującą, choć enigmatyczną dziedzictwo."
+      ]
+    }
+  ]
+}

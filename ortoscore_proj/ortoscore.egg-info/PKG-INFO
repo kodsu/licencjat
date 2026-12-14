@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: ortoscore
+Version: 0.1.0
+Summary: Ocena poprawności ortograficznej polskiego tekstu względem wzorca
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

@@ -1,0 +1,274 @@
+{
+  "dictation": "1-jesienny-spacer",
+  "title": "Jesienny spacer",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 9,
+    "score": 0.8125
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Wczoraj wybraliśmy się na długi spacer po lesie.",
+      "answer": "Wczoraj wybraliśmy się na długi spacer po lesie.",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 2,
+      "reference": "Wśród pożółkłych liści dostrzegliśmy niewielkiego jeża.",
+      "answer": "Wśród pożółkłych liści dostrzegliśmy niewielkiego jeża.",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 3,
+      "reference": "Nieopodal strumienia rosły ogromne paprocie i dzikie krzewy.",
+      "answer": "Nieopodal strumienia rosły ogromne paprocie i dzikie krzewy.",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 4,
+      "reference": "Mój młodszy brat próbował odgadnąć, skąd dochodzi tajemniczy szelest.",
+      "answer": "Muj młodszy brat próbował odgadnąć skąd dochodzi tajemniczy szelest. ",
+      "score": 0.8181818181818181,
+      "counts": {
+        "spelling": 1,
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "o_u",
+          "category": "spelling",
+          "ref": "Mój",
+          "cand": "Muj",
+          "ref_span": [
+            1,
+            2
+          ],
+          "cand_span": [
+            1,
+            2
+          ],
+          "ref_tokens": [
+            0
+          ],
+          "cand_tokens": [
+            0
+          ],
+          "prev_word": null,
+          "next_word": "młodszy",
+          "detail": {
+            "rule": "ó→u",
+            "ref_fragment": "ó",
+            "cand_fragment": "u",
+            "position": 1
+          }
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            34,
+            35
+          ],
+          "cand_span": [
+            35,
+            35
+          ],
+          "ref_tokens": [
+            5
+          ],
+          "cand_tokens": [],
+          "prev_word": "odgadnąć",
+          "next_word": "skąd",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "reference": "Nagle zza drzew wyskoczył przestraszony zając i pomknął w głąb lasu.",
+      "answer": "Nagle zza drzew wyskoczył zaskoczony zając i pomknął wzdłurz lasu",
+      "score": 0.41666666666666663,
+      "counts": {
+        "word": 4,
+        "segmentation": 1,
+        "punctuation": 1,
+        "typo": 1
+      },
+      "errors": [
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "zaskoczony",
+          "ref_span": [
+            26,
+            26
+          ],
+          "cand_span": [
+            26,
+            36
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            4
+          ],
+          "prev_word": "wyskoczył",
+          "next_word": "przestraszony",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "przestraszony",
+          "cand": null,
+          "ref_span": [
+            26,
+            39
+          ],
+          "cand_span": [
+            37,
+            37
+          ],
+          "ref_tokens": [
+            4
+          ],
+          "cand_tokens": [],
+          "prev_word": "wyskoczył",
+          "next_word": "zając",
+          "detail": {}
+        },
+        {
+          "kind": "seg_merged",
+          "category": "segmentation",
+          "ref": "pomknął w",
+          "cand": "pomknął",
+          "ref_span": [
+            48,
+            57
+          ],
+          "cand_span": [
+            45,
+            52
+          ],
+          "ref_tokens": [
+            7,
+            8
+          ],
+          "cand_tokens": [
+            7
+          ],
+          "prev_word": "i",
+          "next_word": "głąb",
+          "detail": {
+            "ref_words": [
+              "pomknął",
+              "w"
+            ],
+            "n_words": 2
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "pomknąłw",
+          "cand": "pomknął",
+          "ref_span": [
+            56,
+            57
+          ],
+          "cand_span": [
+            52,
+            52
+          ],
+          "ref_tokens": [
+            7,
+            8
+          ],
+          "cand_tokens": [
+            7
+          ],
+          "prev_word": "i",
+          "next_word": "głąb",
+          "detail": {
+            "ref_char": "w",
+            "position": 7
+          }
+        },
+        {
+          "kind": "word_extra",
+          "category": "word",
+          "ref": null,
+          "cand": "wzdłurz",
+          "ref_span": [
+            58,
+            58
+          ],
+          "cand_span": [
+            53,
+            60
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            8
+          ],
+          "prev_word": "w",
+          "next_word": "głąb",
+          "detail": {}
+        },
+        {
+          "kind": "word_missing",
+          "category": "word",
+          "ref": "głąb",
+          "cand": null,
+          "ref_span": [
+            58,
+            62
+          ],
+          "cand_span": [
+            61,
+            61
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [],
+          "prev_word": "w",
+          "next_word": "lasu",
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ".",
+          "cand": null,
+          "ref_span": [
+            67,
+            68
+          ],
+          "cand_span": [
+            65,
+            65
+          ],
+          "ref_tokens": [
+            11
+          ],
+          "cand_tokens": [],
+          "prev_word": "lasu",
+          "next_word": null,
+          "detail": {}
+        }
+      ]
+    }
+  ]
+}

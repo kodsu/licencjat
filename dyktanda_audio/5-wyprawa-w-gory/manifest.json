@@ -1,0 +1,45 @@
+{
+  "dictation": "5-wyprawa-w-gory",
+  "items": {
+    "s01_2d45295d0fb0.mp3": {
+      "index": 1,
+      "text": "Wczesnym rankiem wyruszyliśmy na wymagającą wyprawę w Bieszczady.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "2d45295d0fb0",
+      "created": "2026-11-17T23:13:41"
+    },
+    "s02_9b0646fdb1ea.mp3": {
+      "index": 2,
+      "text": "Ścieżka prowadziła przez gęste zarośla, kamieniste zbocza i malownicze połoniny.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "9b0646fdb1ea",
+      "created": "2026-11-17T23:13:43"
+    },
+    "s03_71bcb59218dc.mp3": {
+      "index": 3,
+      "text": "Nasz przewodnik ostrzegł nas przed gwałtownymi zmianami pogody.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "71bcb59218dc",
+      "created": "2026-11-17T23:13:45"
+    },
+    "s04_f42c62885fb4.mp3": {
+      "index": 4,
+      "text": "Mimo zmęczenia podziwialiśmy przepiękne widoki rozciągające się z najwyższego szczytu.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "f42c62885fb4",
+      "created": "2026-11-17T23:13:47"
+    },
+    "s05_4bc3481a2f2c.mp3": {
+      "index": 5,
+      "text": "Wieczorem wróciliśmy do schroniska, gdzie czekała na nas gorąca herbata.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "4bc3481a2f2c",
+      "created": "2026-11-17T23:13:48"
+    }
+  }
+}

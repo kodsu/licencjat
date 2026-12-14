@@ -1,0 +1,267 @@
+{
+  "dictation": "6-stare-biurko",
+  "title": "stare biurko",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 9,
+    "score": 0.9203539823008849
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Stare biurko, z którego pamiętam jeszcze zapach starego papieru, posiadało wykwintną, choć nieco zniszczoną, obwość z ciemnego dębu.",
+      "answer": "Stare biurko, z którego pamiętam jeszcze zapach starego papieru, posiadało wykwintą, choć nieco zniszczoną, obwość z ciemnego dębu.",
+      "score": 0.9565217391304348,
+      "counts": {
+        "typo": 1
+      },
+      "errors": [
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "wykwintną",
+          "cand": "wykwintą",
+          "ref_span": [
+            82,
+            83
+          ],
+          "cand_span": [
+            82,
+            82
+          ],
+          "ref_tokens": [
+            12
+          ],
+          "cand_tokens": [
+            12
+          ],
+          "prev_word": "posiadało",
+          "next_word": "choć",
+          "detail": {
+            "ref_char": "n",
+            "position": 7
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "reference": "Na jego szorstkiej powierzchni, pośród rozsypanych długopisów i starych listów, leżał zwinięty w rulon, tajemniczy fragment manuskryptu, którego treść pozostawała nieodczytana.",
+      "answer": "Na jego szortkiej powierzchni, pośród rozsypanych długopisów i starych listów, leżał zwinięty w rulon tajemniczy fragment manuskryptu, którego treść pozostawała nieodczytana. ",
+      "score": 0.9230769230769231,
+      "counts": {
+        "typo": 1,
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "szorstkiej",
+          "cand": "szortkiej",
+          "ref_span": [
+            12,
+            13
+          ],
+          "cand_span": [
+            12,
+            12
+          ],
+          "ref_tokens": [
+            2
+          ],
+          "cand_tokens": [
+            2
+          ],
+          "prev_word": "jego",
+          "next_word": "powierzchni",
+          "detail": {
+            "ref_char": "s",
+            "position": 4
+          }
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            102,
+            103
+          ],
+          "cand_span": [
+            102,
+            102
+          ],
+          "ref_tokens": [
+            16
+          ],
+          "cand_tokens": [],
+          "prev_word": "rulon",
+          "next_word": "tajemniczy",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "reference": "Zauważyłam, że lakier na biurku, mimo wielu lat, zachował jeszcze delikatny, bursztynowy odcień, świadczący o wcześniejszej pielęgnacji i dbałości.",
+      "answer": "Zauważyłam, że lakier na biurku, mimo wielu lat, zachował jeszcze deliktany, bursztynowy odcień, świadczący o wcześniejszej pielęgnacji i dbałości.",
+      "score": 0.96,
+      "counts": {
+        "typo": 1
+      },
+      "errors": [
+        {
+          "kind": "typo_transposition",
+          "category": "typo",
+          "ref": "delikatny",
+          "cand": "deliktany",
+          "ref_span": [
+            71,
+            73
+          ],
+          "cand_span": [
+            71,
+            73
+          ],
+          "ref_tokens": [
+            13
+          ],
+          "cand_tokens": [
+            13
+          ],
+          "prev_word": "jeszcze",
+          "next_word": "bursztynowy",
+          "detail": {
+            "ref_fragment": "at",
+            "cand_fragment": "ta",
+            "position": 5
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "reference": "W głębi szuflady, ukryty przed światem, znalazłam stary, skórzany notes, w którym, z wdziękiem i precyzją, zapisano przemyślane przemyślenia i refleksje, a pod nimi, niedokończoną definicję słowa \"nostalgia\".",
+      "answer": "W głębi szuflady, ukryty przed światem, znalazłam stary, skórzany notes, w którym z wdziękiem i precyzją zapisano przemyślane przemyślenia i refleksje, a pod nimi niedokończoną definicję słowa nostalgia.",
+      "score": 0.8717948717948718,
+      "counts": {
+        "punctuation": 5
+      },
+      "errors": [
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            81,
+            82
+          ],
+          "cand_span": [
+            82,
+            82
+          ],
+          "ref_tokens": [
+            16
+          ],
+          "cand_tokens": [],
+          "prev_word": "którym",
+          "next_word": "z",
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            105,
+            106
+          ],
+          "cand_span": [
+            105,
+            105
+          ],
+          "ref_tokens": [
+            21
+          ],
+          "cand_tokens": [],
+          "prev_word": "precyzją",
+          "next_word": "zapisano",
+          "detail": {}
+        },
+        {
+          "kind": "punct_missing",
+          "category": "punctuation",
+          "ref": ",",
+          "cand": null,
+          "ref_span": [
+            164,
+            165
+          ],
+          "cand_span": [
+            163,
+            163
+          ],
+          "ref_tokens": [
+            31
+          ],
+          "cand_tokens": [],
+          "prev_word": "nimi",
+          "next_word": "niedokończoną",
+          "detail": {}
+        },
+        {
+          "kind": "punct_quote",
+          "category": "punctuation",
+          "ref": "\"",
+          "cand": null,
+          "ref_span": [
+            196,
+            197
+          ],
+          "cand_span": [
+            193,
+            193
+          ],
+          "ref_tokens": [
+            35
+          ],
+          "cand_tokens": [],
+          "prev_word": "słowa",
+          "next_word": "nostalgia",
+          "detail": {
+            "subtype": "missing"
+          }
+        },
+        {
+          "kind": "punct_quote",
+          "category": "punctuation",
+          "ref": "\"",
+          "cand": null,
+          "ref_span": [
+            206,
+            207
+          ],
+          "cand_span": [
+            202,
+            202
+          ],
+          "ref_tokens": [
+            37
+          ],
+          "cand_tokens": [],
+          "prev_word": "nostalgia",
+          "next_word": null,
+          "detail": {
+            "subtype": "missing"
+          }
+        }
+      ]
+    }
+  ]
+}

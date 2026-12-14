@@ -1,0 +1,164 @@
+{
+  "dictation": "4-burza-nad-jeziorem",
+  "title": "Burza nad jeziorem",
+  "finished": true,
+  "voice_id": "hIssydxXZ1WuDorjx6Ic",
+  "model_id": "eleven_v4",
+  "summary": {
+    "total": 4,
+    "score": 0.9285714285714286
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "reference": "Niebo pociemniało, chociaż jeszcze przed chwilą świeciło słońce.",
+      "answer": "Niebo pociemniało, chociaż jeszcze przed chwilą świeciło słońce. ",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    },
+    {
+      "index": 2,
+      "reference": "Nad jeziorem pojawiły się ciężkie, granatowe chmury zwiastujące gwałtowną burzę.",
+      "answer": "Nad jeziorem pojawiły się ciężkie, granatowe chmury, zwiastujące gwałtowną burzę.",
+      "score": 0.9166666666666666,
+      "counts": {
+        "punctuation": 1
+      },
+      "errors": [
+        {
+          "kind": "punct_extra",
+          "category": "punctuation",
+          "ref": null,
+          "cand": ",",
+          "ref_span": [
+            52,
+            52
+          ],
+          "cand_span": [
+            51,
+            52
+          ],
+          "ref_tokens": [],
+          "cand_tokens": [
+            8
+          ],
+          "prev_word": "chmury",
+          "next_word": "zwiastujące",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "reference": "Rybacy pospiesznie schowali wędki i ruszyli w stronę pobliskiej przystani.",
+      "answer": "Rybacy pośpiesznie schowali wędki i ruszyli w stronę pobliskiej przystani. ",
+      "score": 0.9090909090909091,
+      "counts": {
+        "spelling": 1
+      },
+      "errors": [
+        {
+          "kind": "diacritic",
+          "category": "spelling",
+          "ref": "pospiesznie",
+          "cand": "pośpiesznie",
+          "ref_span": [
+            9,
+            10
+          ],
+          "cand_span": [
+            9,
+            10
+          ],
+          "ref_tokens": [
+            1
+          ],
+          "cand_tokens": [
+            1
+          ],
+          "prev_word": "Rybacy",
+          "next_word": "schowali",
+          "detail": {
+            "rule": "s→ś",
+            "ref_fragment": "s",
+            "cand_fragment": "ś",
+            "position": 2
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "reference": "Wkrótce rozległ się potężny grzmot, a z nieba lunął rzęsisty deszcz.",
+      "answer": "Wkrótce rozległ się potężny grzmot, a z nieba runął rzęsity deszcz.",
+      "score": 0.8461538461538461,
+      "counts": {
+        "typo": 2
+      },
+      "errors": [
+        {
+          "kind": "typo_substitution",
+          "category": "typo",
+          "ref": "lunął",
+          "cand": "runął",
+          "ref_span": [
+            46,
+            47
+          ],
+          "cand_span": [
+            46,
+            47
+          ],
+          "ref_tokens": [
+            9
+          ],
+          "cand_tokens": [
+            9
+          ],
+          "prev_word": "nieba",
+          "next_word": "rzęsisty",
+          "detail": {
+            "ref_char": "l",
+            "cand_char": "r",
+            "position": 0
+          }
+        },
+        {
+          "kind": "typo_omission",
+          "category": "typo",
+          "ref": "rzęsisty",
+          "cand": "rzęsity",
+          "ref_span": [
+            57,
+            58
+          ],
+          "cand_span": [
+            57,
+            57
+          ],
+          "ref_tokens": [
+            10
+          ],
+          "cand_tokens": [
+            10
+          ],
+          "prev_word": "lunął",
+          "next_word": "deszcz",
+          "detail": {
+            "ref_char": "s",
+            "position": 5
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "reference": "Dopiero po kilkudziesięciu minutach zza chmur wyjrzała nieśmiało tęcza.",
+      "answer": "Dopiero po kilkudziesięciu minutach zza chmur wyjrzała nieśmiało tęcza.",
+      "score": 1.0,
+      "counts": {},
+      "errors": []
+    }
+  ]
+}

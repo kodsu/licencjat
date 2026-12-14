@@ -1,0 +1,32 @@
+| Poz. | Słowo poprawne | Ryzyko błędu (%) | Najbardziej kuszący błąd | Kategoria pułapki | Delta logP |
+|---:|---|---:|---|---|---:|
+| 1 | kożuch | 98.8 | koszuch | OTHER |+4.34 |
+| 2 | bąbel | 96.2 | bombel | NASAL |+3.12 |
+| 3 | rzeźbiarz | 68.0 | rzeźbiasz | OTHER |+0.68 |
+| 4 | zdrój | 66.0 | zdruj | O_U |+0.66 |
+| 5 | żołądź | 40.5 | żołądzi | SOFTENING |-0.39 |
+| 6 | źrebię | 36.9 | źrebiem | NASAL |-0.66 |
+| 7 | chociaż | 20.7 | chociarz | RZ_Z |-1.93 |
+| 8 | hierarchia | 15.9 | chierarchia | CH_H |-1.92 |
+| 9 | ażeby | 7.2 | arzeby | RZ_Z |-2.69 |
+| 10 | łódź | 6.6 | łódzi | SOFTENING |-2.65 |
+| 11 | trzcina | 5.4 | tżcina | RZ_Z |-2.92 |
+| 12 | chrapać | 4.2 | hrapać | CH_H |-3.27 |
+| 13 | dźwig | 2.3 | dziwig | SOFTENING |-3.90 |
+| 14 | wąsy | 1.8 | wonsy | NASAL |-4.03 |
+| 15 | trzmiel | 1.7 | tżmiel | RZ_Z |-4.11 |
+| 16 | ogórek | 1.5 | ogurek | O_U |-4.21 |
+| 17 | jeżeli | 1.3 | jeszeli | OTHER |-4.72 |
+| 18 | ósmy | 0.9 | usmy | O_U |-4.70 |
+| 19 | rozstrzygnąć | 0.8 | rozstrzygnąci | SOFTENING |-4.82 |
+| 20 | ćwiartka | 0.4 | ciwiartka | SOFTENING |-5.49 |
+| 21 | brzoza | 0.3 | bszoza | OTHER |-6.28 |
+| 22 | podróż | 0.1 | podruż | O_U |-6.83 |
+| 23 | uśmiech | 0.0 | uśmiecch | CH_H |-8.58 |
+| 24 | szczęście | 0.0 | szczęściie | OTHER |-9.39 |
+| 25 | przyjaciel | 0.0 | przyjaciiel | OTHER |-8.80 |
+| 26 | szczypiorek | 0.0 | rzczypiorek | OTHER |-9.11 |
+| 27 | wszechświat | 0.0 | wrzechświat | OTHER |-10.34 |
+| 28 | pierwiastek | 0.0 | pierwiiastek | OTHER |-11.38 |
+| 29 | śmierć | 0.0 | śmiierć | OTHER |-11.87 |
+| 30 | bezwzględny | 0.0 | bezwzglemdny | NASAL |-15.10 |

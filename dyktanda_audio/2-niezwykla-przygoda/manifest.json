@@ -1,0 +1,45 @@
+{
+  "dictation": "2-niezwykla-przygoda",
+  "items": {
+    "s01_5cb6c7209a8c.mp3": {
+      "index": 1,
+      "text": "Pewnego wieczoru Michał znalazł na strychu starą, zakurzoną skrzynię.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "5cb6c7209a8c",
+      "created": "2026-11-17T23:05:27"
+    },
+    "s02_9f2af01cd03e.mp3": {
+      "index": 2,
+      "text": "W środku znajdowały się pożółkłe fotografie, mosiężny zegarek i tajemniczy list.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "9f2af01cd03e",
+      "created": "2026-11-17T23:05:29"
+    },
+    "s03_0232011e511d.mp3": {
+      "index": 3,
+      "text": "Chłopiec zawołał siostrę, żeby wspólnie odkryć historię tych przedmiotów.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "0232011e511d",
+      "created": "2026-11-17T23:05:31"
+    },
+    "s04_0bc279b889a5.mp3": {
+      "index": 4,
+      "text": "Z listu wynikało, że ich pradziadek podróżował niegdyś po dalekich krajach.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "0bc279b889a5",
+      "created": "2026-11-17T23:05:33"
+    },
+    "s05_5696dc998d24.mp3": {
+      "index": 5,
+      "text": "Rodzeństwo postanowiło odnaleźć pozostałe pamiątki ukryte w domu.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "5696dc998d24",
+      "created": "2026-11-17T23:05:35"
+    }
+  }
+}

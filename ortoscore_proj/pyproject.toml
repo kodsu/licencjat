@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ortoscore"
+version = "0.1.0"
+description = "Ocena poprawności ortograficznej polskiego tekstu względem wzorca"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["ortoscore"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

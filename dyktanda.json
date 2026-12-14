@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "dictations": [
+    {
+      "id": "1-jesienny-spacer",
+      "number": 1,
+      "title": "Jesienny spacer",
+      "sentences": [
+        "Wczoraj wybraliśmy się na długi spacer po lesie.",
+        "Wśród pożółkłych liści dostrzegliśmy niewielkiego jeża.",
+        "Nieopodal strumienia rosły ogromne paprocie i dzikie krzewy.",
+        "Mój młodszy brat próbował odgadnąć, skąd dochodzi tajemniczy szelest.",
+        "Nagle zza drzew wyskoczył przestraszony zając i pomknął w głąb lasu."
+      ]
+    },
+    {
+      "id": "2-niezwykla-przygoda",
+      "number": 2,
+      "title": "Niezwykła przygoda",
+      "sentences": [
+        "Pewnego wieczoru Michał znalazł na strychu starą, zakurzoną skrzynię.",
+        "W środku znajdowały się pożółkłe fotografie, mosiężny zegarek i tajemniczy list.",
+        "Chłopiec zawołał siostrę, żeby wspólnie odkryć historię tych przedmiotów.",
+        "Z listu wynikało, że ich pradziadek podróżował niegdyś po dalekich krajach.",
+        "Rodzeństwo postanowiło odnaleźć pozostałe pamiątki ukryte w domu."
+      ]
+    },
+    {
+      "id": "3-w-szkolnej-bibliotece",
+      "number": 3,
+      "title": "W szkolnej bibliotece",
+      "sentences": [
+        "Podczas przerwy Karolina poszła do szkolnej biblioteki.",
+        "Chciała wypożyczyć książkę o podróżach i niezwykłych odkryciach geograficznych.",
+        "Bibliotekarka poleciła jej obszerny atlas przedstawiający najdalsze zakątki świata.",
+        "Dziewczynka przejrzała również opowieści o żeglarzach, odkrywcach i podróżnikach.",
+        "Ostatecznie wybrała trzy książki, które zamierzała przeczytać podczas ferii."
+      ]
+    },
+    {
+      "id": "4-burza-nad-jeziorem",
+      "number": 4,
+      "title": "Burza nad jeziorem",
+      "sentences": [
+        "Niebo pociemniało, chociaż jeszcze przed chwilą świeciło słońce.",
+        "Nad jeziorem pojawiły się ciężkie, granatowe chmury zwiastujące gwałtowną burzę.",
+        "Rybacy pospiesznie schowali wędki i ruszyli w stronę pobliskiej przystani.",
+        "Wkrótce rozległ się potężny grzmot, a z nieba lunął rzęsisty deszcz.",
+        "Dopiero po kilkudziesięciu minutach zza chmur wyjrzała nieśmiało tęcza."
+      ]
+    },
+    {
+      "id": "5-wyprawa-w-gory",
+      "number": 5,
+      "title": "Wyprawa w góry",
+      "sentences": [
+        "Wczesnym rankiem wyruszyliśmy na wymagającą wyprawę w Bieszczady.",
+        "Ścieżka prowadziła przez gęste zarośla, kamieniste zbocza i malownicze połoniny.",
+        "Nasz przewodnik ostrzegł nas przed gwałtownymi zmianami pogody.",
+        "Mimo zmęczenia podziwialiśmy przepiękne widoki rozciągające się z najwyższego szczytu.",
+        "Wieczorem wróciliśmy do schroniska, gdzie czekała na nas gorąca herbata."
+      ]
+    },
+    {
+      "id": "6-stare-biurko",
+      "number": 6,
+      "title": "stare biurko",
+      "sentences": [
+        "Stare biurko, z którego pamiętam jeszcze zapach starego papieru, posiadało wykwintną, choć nieco zniszczoną, obwość z ciemnego dębu.",
+        "Na jego szorstkiej powierzchni, pośród rozsypanych długopisów i starych listów, leżał zwinięty w rulon, tajemniczy fragment manuskryptu, którego treść pozostawała nieodczytana.",
+        "Zauważyłam, że lakier na biurku, mimo wielu lat, zachował jeszcze delikatny, bursztynowy odcień, świadczący o wcześniejszej pielęgnacji i dbałości.",
+        "W głębi szuflady, ukryty przed światem, znalazłam stary, skórzany notes, w którym, z wdziękiem i precyzją, zapisano przemyślane przemyślenia i refleksje, a pod nimi, niedokończoną definicję słowa \"nostalgia\"."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "dictation": "4-burza-nad-jeziorem",
+  "items": {
+    "s01_b4c7b56693be.mp3": {
+      "index": 1,
+      "text": "Niebo pociemniało, chociaż jeszcze przed chwilą świeciło słońce.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "b4c7b56693be",
+      "created": "2026-11-17T23:46:37"
+    },
+    "s02_3406d58694d6.mp3": {
+      "index": 2,
+      "text": "Nad jeziorem pojawiły się ciężkie, granatowe chmury zwiastujące gwałtowną burzę.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "3406d58694d6",
+      "created": "2026-11-17T23:46:39"
+    },
+    "s03_bc1629545944.mp3": {
+      "index": 3,
+      "text": "Rybacy pospiesznie schowali wędki i ruszyli w stronę pobliskiej przystani.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "bc1629545944",
+      "created": "2026-11-17T23:46:41"
+    },
+    "s04_42a1f1b63974.mp3": {
+      "index": 4,
+      "text": "Wkrótce rozległ się potężny grzmot, a z nieba lunął rzęsisty deszcz.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "42a1f1b63974",
+      "created": "2026-11-17T23:46:43"
+    },
+    "s05_8fb5a5a5b1ce.mp3": {
+      "index": 5,
+      "text": "Dopiero po kilkudziesięciu minutach zza chmur wyjrzała nieśmiało tęcza.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "8fb5a5a5b1ce",
+      "created": "2026-11-17T23:46:45"
+    }
+  }
+}

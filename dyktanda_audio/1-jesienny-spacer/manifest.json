@@ -1,0 +1,45 @@
+{
+  "dictation": "1-jesienny-spacer",
+  "items": {
+    "s01_cbe6d1041fcc.mp3": {
+      "index": 1,
+      "text": "Wczoraj wybraliśmy się na długi spacer po lesie.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "cbe6d1041fcc",
+      "created": "2026-11-17T16:53:47"
+    },
+    "s02_8e7fb812744a.mp3": {
+      "index": 2,
+      "text": "Wśród pożółkłych liści dostrzegliśmy niewielkiego jeża.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "8e7fb812744a",
+      "created": "2026-11-17T16:53:49"
+    },
+    "s03_c32e663d3e2c.mp3": {
+      "index": 3,
+      "text": "Nieopodal strumienia rosły ogromne paprocie i dzikie krzewy.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "c32e663d3e2c",
+      "created": "2026-11-17T16:53:51"
+    },
+    "s04_a20822abb886.mp3": {
+      "index": 4,
+      "text": "Mój młodszy brat próbował odgadnąć, skąd dochodzi tajemniczy szelest.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "a20822abb886",
+      "created": "2026-11-17T16:53:53"
+    },
+    "s05_2ddb6eccb427.mp3": {
+      "index": 5,
+      "text": "Nagle zza drzew wyskoczył przestraszony zając i pomknął w głąb lasu.",
+      "voice_id": "hIssydxXZ1WuDorjx6Ic",
+      "model_id": "eleven_v4",
+      "sha256_12": "2ddb6eccb427",
+      "created": "2026-11-17T16:53:55"
+    }
+  }
+}
